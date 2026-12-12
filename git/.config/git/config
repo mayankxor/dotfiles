@@ -5,6 +5,9 @@
   pager = delta
   editor = nvim
 
+[gpg]
+  format = ssh
+
 [init]
   defaultBranch = main
 
@@ -29,6 +32,7 @@
   tag = true
 
 [tag]
+  gpgsign = true
   sort = version:refname
 
 [help]
@@ -55,6 +59,9 @@
 [merge]
   conflictStyle = zdiff3
 
+[rerere]
+  enabled = true
+
 [log]
   abbrevCommit = true
 
@@ -69,6 +76,7 @@
   default = simple
 
 [commit]
+  gpgsign = true
   verbose = true
 
 [url "git@github.com:"]
